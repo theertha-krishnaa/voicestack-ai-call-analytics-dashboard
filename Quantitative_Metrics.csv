@@ -1,0 +1,20 @@
+Metric,Value
+total_calls,1342
+answered_calls,1102
+missed_calls,61
+prequeue_drops,140
+short_missed,14
+not_connected,25
+inbound_calls,699
+outbound_calls,643
+new_patients,191
+existing_patients,1096
+other_contact_type,55
+avg_ring_duration,9.204172876304025
+avg_conversation_duration,106.59538002980626
+avg_voicemail_duration,1.7011922503725783
+avg_total_duration,125.43144560357675
+peak_hour_1,23:00 (190 calls)
+peak_hour_2,21:00 (171 calls)
+peak_hour_3,20:00 (154 calls)
+avg_calls_per_day,111.83
